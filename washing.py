@@ -1,6 +1,6 @@
 import math
 import tkinter as tk
-import washing_solution as student
+import washing_functions as student
 
 FONT = "Segoe UI"
 SCREEN_FONT = "Consolas"
