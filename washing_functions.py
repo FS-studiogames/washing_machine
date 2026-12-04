@@ -31,10 +31,3 @@ def door_locked(step):
         return False
 
     return True    
-# step_time(step): say how many seconds each step lasts. "wash" takes 6, "rinse" 4 and "spin" 3.
-
-# next_step(step): a step just finished, so say which one comes next. After "wash" comes "rinse", after "rinse" comes "spin", and after "spin" comes "done".
-
-# drum_speed(step): say how fast the drum turns. "wash" is 2, "rinse" 4, "spin" 10 and "done" 0.
-
-# door_locked(step): say True while the machine is working, and False only when the step is "done". If you open the door too early, water splashes on the floor.
